@@ -1,0 +1,8 @@
+recordings/
+logs/
+cookie*.txt
+config.json
+bin/ffmpeg
+__pycache__/
+*.pyc
+.DS_Store

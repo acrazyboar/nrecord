@@ -1,0 +1,10 @@
+{
+  "rooms": [],
+  "poll_interval": 20,
+  "quality": 10000,
+  "output_dir": "recordings",
+  "ffmpeg_path": "bin/ffmpeg",
+  "cookie_file": "cookie.txt",
+  "log_dir": "logs",
+  "stall_timeout": 180
+}
